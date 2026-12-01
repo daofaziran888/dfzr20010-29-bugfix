@@ -272,22 +272,26 @@ class RankingInput(Intake):
         min_length=1,
     )
     field_4: str | None = Field(
-        alias='计算时间',
+        alias='组别分类',
         default=None,
     )
     field_5: str | None = Field(
-        alias='登记编号',
+        alias='计算时间',
         default=None,
     )
     field_6: str | None = Field(
-        alias='负责人',
+        alias='登记编号',
         default=None,
     )
     field_7: str | None = Field(
-        alias='生效版本',
+        alias='负责人',
         default=None,
     )
     field_8: str | None = Field(
+        alias='生效版本',
+        default=None,
+    )
+    field_9: str | None = Field(
         alias='备注说明',
         default=None,
     )
@@ -344,22 +348,34 @@ class AwardInput(Intake):
         min_length=1,
     )
     field_4: str | None = Field(
-        alias='颁奖顺序',
+        alias='关联赛项',
         default=None,
     )
     field_5: str | None = Field(
-        alias='登记编号',
+        alias='组别分类',
         default=None,
     )
     field_6: str | None = Field(
-        alias='负责人',
+        alias='颁发名次',
         default=None,
     )
     field_7: str | None = Field(
-        alias='生效版本',
+        alias='颁奖顺序',
         default=None,
     )
     field_8: str | None = Field(
+        alias='登记编号',
+        default=None,
+    )
+    field_9: str | None = Field(
+        alias='负责人',
+        default=None,
+    )
+    field_10: str | None = Field(
+        alias='生效版本',
+        default=None,
+    )
+    field_11: str | None = Field(
         alias='备注说明',
         default=None,
     )
